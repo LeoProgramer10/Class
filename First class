@@ -1,0 +1,17 @@
+class Carro:
+    def __init__(self,marca,modelo, ano, preco,cor):
+        self.marca = marca
+        self.modelo = modelo
+        self.ano = ano
+        self.preco = preco
+        self.cor = cor
+    
+    def informacoes(self):
+        print(f"Marca: {self.marca}\nModelo:{self.modelo}\nAno: {self.modelo}\nPreço:{self.preco}\nCor:{self.cor}"
+             )
+    
+carro1 = Carro("Ford","Ka",2015,"R$35.000,00","Prata")
+carro2 = Carro("Chevrolet","Onix",2020,"R$50.000,00","Preto")
+    
+print("Carro 1:\n",carro1.informacoes(),"\n")
+print("Carro 2:\n",carro2.informacoes())
